@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#173f35"><meta name="description" content="FoodCost Pro recipe costing and profit management">
+<link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+<title>FoodCost Pro</title>
+</head>
+<body>
+<header class="topbar"><div class="brand"><div class="brandmark">FC</div><div><strong>FoodCost Pro</strong><small>Recipe costing & profit management</small></div></div><div class="top-actions"><span id="saveStatus">Saved locally</span><button class="ghost" id="exportBtn">Export backup</button><label class="ghost file-label">Import backup<input type="file" id="importFile" accept="application/json"></label></div></header>
+<div class="shell">
+<aside class="sidebar"><nav id="nav">
+<button class="nav-item active" data-page="dashboard">▦ <span>Dashboard</span></button>
+<button class="nav-item" data-page="materials">▤ <span>Materials</span></button>
+<button class="nav-item" data-page="recipes">▧ <span>Recipes</span></button>
+<button class="nav-item" data-page="overheads">▥ <span>Overheads</span></button>
+<button class="nav-item" data-page="pricing">％ <span>Pricing</span></button>
+<button class="nav-item" data-page="reports">▨ <span>Reports</span></button>
+<button class="nav-item" data-page="settings">⚙ <span>Settings</span></button>
+</nav><div class="sidebar-note">Your costing workspace<br><small>Offline-ready • Private to this device</small></div></aside>
+<main id="main" class="main"><div class="loading">Loading FoodCost Pro…</div></main>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<dialog id="modal"><div id="modalContent"></div></dialog>
+<script src="app.js"></script>
+</body></html>
